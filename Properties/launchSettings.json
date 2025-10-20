@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Promptly (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Promptly (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
